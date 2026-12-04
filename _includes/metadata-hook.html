@@ -1,0 +1,31 @@
+{% if page.datatable %}
+  <!-- CSS de DataTables adaptado a Bootstrap 5 -->
+  <link rel="stylesheet" href="https://datatables.net">
+
+  <style>
+    /* Permite que el texto largo haga salto de línea en las celdas de Chirpy */
+    .datatable td, .datatable th {
+      white-space: normal !important;
+    }
+  </style>
+
+  <!-- jQuery y DataTables JS -->
+  <script defer src="https://jquery.com"></script>
+  <script defer src="https://datatables.net"></script>
+  <script defer src="https://datatables.net"></script>
+
+  <!-- Inicialización automática para cualquier tabla con la clase .datatable -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      if (window.jQuery) {
+        $('.datatable').DataTable({
+          language: {
+            url: 'https://datatables.net'
+          },
+          pageLength: 10,
+          responsive: true
+        });
+      }
+    });
+  </script>
+{% endif %}
