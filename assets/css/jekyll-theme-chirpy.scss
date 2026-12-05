@@ -1,0 +1,5 @@
+/* Ampliar el ancho de la columna de contenido del post */
+#main-wrapper .col-xl-8 {
+    flex: 0 0 auto;
+    width: 75%; /* El valor predeterminado suele ser 66.67%, puedes probar con 70%, 75%, 80% */
+}
