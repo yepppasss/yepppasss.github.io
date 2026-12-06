@@ -1,9 +1,0 @@
-/* Primero ajusta el ancho de la columna (si ya lo cambiaste antes, puedes saltar este paso) */
-#main-wrapper .col-xl-8 {
-    width: 85%; /* o un valor mayor que hayas probado */
-}
-
-/* Clave: aumenta el max-width del contenedor principal */
-#main {
-    max-width: 1400px; /* Ajusta según necesites, el valor predeterminado suele ser 1150px */
-}
