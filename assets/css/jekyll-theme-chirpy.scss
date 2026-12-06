@@ -17,3 +17,22 @@
     max-width: 100%;
   }
 }
+
+/* Tablas sin scroll horizontal */
+.table-wrapper {
+  overflow-x: visible !important;
+}
+
+.table-wrapper > table,
+.content table {
+  width: 100% !important;
+  min-width: 100% !important;
+  table-layout: auto;
+}
+
+.content table th,
+.content table td {
+  white-space: normal !important;   /* permite saltos de línea */
+  word-break: break-word;           /* parte palabras largas (URLs, rutas...) */
+  overflow-wrap: anywhere;
+}
